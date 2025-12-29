@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\LINQstudentproject\bin\Debug\net8.0\LINQstudentproject.exe
+C:\Users\ASUS\Desktop\LINQstudentproject\bin\Debug\net8.0\LINQstudentproject.deps.json
+C:\Users\ASUS\Desktop\LINQstudentproject\bin\Debug\net8.0\LINQstudentproject.runtimeconfig.json
+C:\Users\ASUS\Desktop\LINQstudentproject\bin\Debug\net8.0\LINQstudentproject.dll
+C:\Users\ASUS\Desktop\LINQstudentproject\bin\Debug\net8.0\LINQstudentproject.pdb
+C:\Users\ASUS\Desktop\LINQstudentproject\obj\Debug\net8.0\LINQstudentproject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\LINQstudentproject\obj\Debug\net8.0\LINQstudentproject.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\LINQstudentproject\obj\Debug\net8.0\LINQstudentproject.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\LINQstudentproject\obj\Debug\net8.0\LINQstudentproject.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\LINQstudentproject\obj\Debug\net8.0\LINQstudentproject.dll
+C:\Users\ASUS\Desktop\LINQstudentproject\obj\Debug\net8.0\refint\LINQstudentproject.dll
+C:\Users\ASUS\Desktop\LINQstudentproject\obj\Debug\net8.0\LINQstudentproject.pdb
+C:\Users\ASUS\Desktop\LINQstudentproject\obj\Debug\net8.0\LINQstudentproject.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\LINQstudentproject\obj\Debug\net8.0\ref\LINQstudentproject.dll
